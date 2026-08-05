@@ -1,0 +1,30 @@
+{
+  "platform": "cognodb",
+  "duration_s": 20,
+  "levels": {
+    "1": {
+      "completed_ops": 55,
+      "elapsed_s": 20.044,
+      "ops_per_s": 2.74,
+      "read_ratio": 0.9
+    },
+    "10": {
+      "completed_ops": 529,
+      "elapsed_s": 20.318,
+      "ops_per_s": 26.04,
+      "read_ratio": 0.9
+    },
+    "40": {
+      "completed_ops": 2119,
+      "elapsed_s": 20.948,
+      "ops_per_s": 101.15,
+      "read_ratio": 0.9
+    }
+  },
+  "dataset_state": {
+    "total_edges": 352768,
+    "nodes": 27769,
+    "edges": 34972,
+    "partial_load": true
+  }
+}

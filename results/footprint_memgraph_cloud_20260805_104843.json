@@ -1,0 +1,8 @@
+{
+  "platform": "memgraph_cloud",
+  "display_name": "Memgraph Cloud",
+  "nodes": 27769,
+  "edges": 352768,
+  "labels": "not observable",
+  "indexes": "not observable"
+}

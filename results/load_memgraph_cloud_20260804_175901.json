@@ -1,0 +1,8 @@
+{
+  "platform": "memgraph_cloud",
+  "display_name": "Memgraph Cloud",
+  "status": "failed",
+  "phase": "nodes",
+  "error": "NameError: name 'cfg' is not defined",
+  "ts": "20260804_175901"
+}

@@ -1,0 +1,8 @@
+{
+  "platform": "cognodb",
+  "display_name": "CognoDB",
+  "status": "failed",
+  "phase": "edges",
+  "error": "TransientError: {code: Neo.TransientError.General.OutOfTimeError} {message: context deadline exceeded}",
+  "ts": "20260804_134924"
+}

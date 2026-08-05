@@ -1,0 +1,26 @@
+{
+  "platform": "neo4j_aura",
+  "duration_s": 15,
+  "levels": {
+    "1": {
+      "completed_ops": 127,
+      "elapsed_s": 15.241,
+      "ops_per_s": 8.33,
+      "read_ratio": 0.9
+    },
+    "10": {
+      "completed_ops": 130,
+      "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+    },
+    "40": {
+      "completed_ops": 142,
+      "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+    }
+  },
+  "dataset_state": {
+    "total_edges": 352768,
+    "nodes": 27769,
+    "edges": 352768,
+    "partial_load": false
+  }
+}

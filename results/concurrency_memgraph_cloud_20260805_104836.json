@@ -1,0 +1,30 @@
+{
+  "platform": "memgraph_cloud",
+  "duration_s": 30,
+  "levels": {
+    "1": {
+      "completed_ops": 12,
+      "elapsed_s": 35.186,
+      "ops_per_s": 0.34,
+      "read_ratio": 0.9
+    },
+    "10": {
+      "completed_ops": 165,
+      "elapsed_s": 31.265,
+      "ops_per_s": 5.28,
+      "read_ratio": 0.9
+    },
+    "40": {
+      "completed_ops": 521,
+      "elapsed_s": 32.569,
+      "ops_per_s": 16.0,
+      "read_ratio": 0.9
+    }
+  },
+  "dataset_state": {
+    "total_edges": 352768,
+    "nodes": 27769,
+    "edges": 352768,
+    "partial_load": false
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "platform": "memgraph_cloud",
+  "display_name": "Memgraph Cloud",
+  "status": "failed",
+  "phase": "edges",
+  "error": "BufferError: Existing exports of data: object cannot be re-sized",
+  "ts": "20260804_170703"
+}

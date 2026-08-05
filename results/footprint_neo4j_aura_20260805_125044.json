@@ -1,0 +1,31 @@
+{
+  "platform": "neo4j_aura",
+  "display_name": "Neo4j AuraDB Free",
+  "nodes": 27769,
+  "edges": 352768,
+  "labels": [
+    "Paper"
+  ],
+  "indexes": [
+    [
+      "index_1b9dcc97",
+      "LOOKUP",
+      "ONLINE"
+    ],
+    [
+      "index_460996c0",
+      "LOOKUP",
+      "ONLINE"
+    ],
+    [
+      "paper_id",
+      "RANGE",
+      "ONLINE"
+    ],
+    [
+      "paper_year",
+      "RANGE",
+      "ONLINE"
+    ]
+  ]
+}

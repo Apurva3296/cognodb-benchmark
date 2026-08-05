@@ -1,0 +1,8 @@
+{
+  "platform": "falkordb_cloud",
+  "display_name": "FalkorDB Cloud",
+  "status": "failed",
+  "phase": "edges",
+  "error": "TimeoutError: Timeout reading from socket",
+  "ts": "20260804_200055"
+}

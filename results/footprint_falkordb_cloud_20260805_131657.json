@@ -1,0 +1,8 @@
+{
+  "platform": "falkordb_cloud",
+  "display_name": "FalkorDB Cloud",
+  "nodes": 27769,
+  "edges": 352768,
+  "labels": "not observable",
+  "indexes": "not observable"
+}

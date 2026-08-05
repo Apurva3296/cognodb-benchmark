@@ -1,0 +1,24 @@
+{
+  "platform": "memgraph_cloud",
+  "batches": {
+    "nodes": 278,
+    "edges": 3528
+  },
+  "total_rows": {
+    "nodes": 27769,
+    "edges": 352768
+  },
+  "batch_size": 100,
+  "edge_batch_size": 100,
+  "ddl": {
+    "constraint_ok": true,
+    "index_ok": true,
+    "note": "neo4j-style IF NOT EXISTS DDL"
+  },
+  "nodes_skipped_resume": true,
+  "nodes_seconds": 0.33696190000046045,
+  "edges_seconds": 59222.843130099995,
+  "nodes_per_sec": 82409.91043783305,
+  "edges_per_sec": 5.956620475397369,
+  "ts": "20260805_105359"
+}

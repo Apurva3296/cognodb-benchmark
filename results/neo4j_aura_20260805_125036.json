@@ -1,0 +1,32 @@
+{
+  "platform": "neo4j_aura",
+  "display_name": "Neo4j AuraDB Free",
+  "queries": {
+    "1hop": {
+      "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+    },
+    "2hop": {
+      "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+    },
+    "3hop": {
+      "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+    },
+    "point_lookup": {
+      "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+    },
+    "indexed_lookup": {
+      "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+    },
+    "aggregation": {
+      "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+    }
+  },
+  "dataset_state": {
+    "total_edges": 352768,
+    "error": "ClientError: {code: Neo.ClientError.Database.DatabaseNotFound} {message: Database d3508016 not found}"
+  },
+  "meta": {
+    "iterations": 100,
+    "warmup": 10
+  }
+}

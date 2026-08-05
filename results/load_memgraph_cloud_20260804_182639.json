@@ -1,0 +1,8 @@
+{
+  "platform": "memgraph_cloud",
+  "display_name": "Memgraph Cloud",
+  "status": "failed",
+  "phase": "edges",
+  "error": "ServiceUnavailable: Couldn't connect to 54.167.230.54:7687 (resolved to ('54.167.230.54:7687',)):\nFailed to establish connection to ResolvedIPv4Address(('54.167.230.54', 7687)) (reason [WinError 10051] A socket operation was attempted to an unreachable network)",
+  "ts": "20260804_182639"
+}

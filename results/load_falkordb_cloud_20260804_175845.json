@@ -1,0 +1,8 @@
+{
+  "platform": "falkordb_cloud",
+  "display_name": "FalkorDB Cloud",
+  "status": "failed",
+  "phase": "nodes",
+  "error": "NameError: name 'cfg' is not defined",
+  "ts": "20260804_175845"
+}

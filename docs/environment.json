@@ -1,0 +1,20 @@
+{
+  "machine": {
+    "os": "Windows",
+    "python": "3.14.3",
+    "neo4j_driver": "5.28.2",
+    "docker": "29.6.1",
+    "egress_ip": "122.168.69.175",
+    "egress_location": "Bengaluru, Karnataka, IN (Bharti Airtel)",
+    "timezone": "Asia/Kolkata",
+    "timestamp_utc": "2026-08-04"
+  },
+  "platform_regions": {
+    "cognodb": "TBD - check console; machine egress is Bengaluru, IN (ap-south-1 for FalkorDB endpoint)",
+    "neo4j_aura": "TBD - check console",
+    "memgraph_cloud": "us-east-1 (3.92.163.186 resolves to AWS us-east-1)",
+    "falkordb_cloud": "ap-south-1 (AWS Mumbai; matches machine egress region)",
+    "neo4j_local": "local (Bengaluru, IN)"
+  },
+  "note": "All cloud platforms must be compared against the same machine/network/region basis. Where a platform offers region choice, match CognoDB's region."
+}

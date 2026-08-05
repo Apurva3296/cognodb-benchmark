@@ -1,0 +1,31 @@
+{
+  "platform": "neo4j_local",
+  "display_name": "Neo4j Community (Docker, capped)",
+  "nodes": 27769,
+  "edges": 352768,
+  "labels": [
+    "Paper"
+  ],
+  "indexes": [
+    [
+      "index_343aff4e",
+      "LOOKUP",
+      "ONLINE"
+    ],
+    [
+      "index_f7700477",
+      "LOOKUP",
+      "ONLINE"
+    ],
+    [
+      "paper_id",
+      "RANGE",
+      "ONLINE"
+    ],
+    [
+      "paper_year",
+      "RANGE",
+      "ONLINE"
+    ]
+  ]
+}

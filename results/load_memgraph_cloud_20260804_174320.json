@@ -1,0 +1,8 @@
+{
+  "platform": "memgraph_cloud",
+  "display_name": "Memgraph Cloud",
+  "status": "failed",
+  "phase": "edges",
+  "error": "TransientError: {code: Memgraph.TransientError.MemgraphError.MemgraphError} {message: Cannot resolve conflicting transactions. Retry this transaction when the conflicting transaction is finished. For more details, visit https://memgraph.com/docs}",
+  "ts": "20260804_174320"
+}

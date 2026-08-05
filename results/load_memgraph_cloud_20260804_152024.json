@@ -1,0 +1,8 @@
+{
+  "platform": "memgraph_cloud",
+  "display_name": "Memgraph Cloud",
+  "status": "failed",
+  "phase": "nodes",
+  "error": "ServiceUnavailable: Couldn't connect to 3.92.163.186:7687 (resolved to ('3.92.163.186:7687',)):\nConnection to 3.92.163.186:7687 closed with incomplete handshake response",
+  "ts": "20260804_152024"
+}

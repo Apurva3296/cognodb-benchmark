@@ -1,0 +1,24 @@
+{
+  "platform": "falkordb_cloud",
+  "batches": {
+    "nodes": 28,
+    "edges": 353
+  },
+  "total_rows": {
+    "nodes": 27769,
+    "edges": 352768
+  },
+  "batch_size": 1000,
+  "edge_batch_size": 1000,
+  "ddl": {
+    "constraint_ok": false,
+    "index_ok": false,
+    "note": "index/constraint DDL failed (ResponseError)"
+  },
+  "nodes_skipped_resume": true,
+  "nodes_seconds": 0.08316180000838358,
+  "edges_seconds": 55604.771198400005,
+  "nodes_per_sec": 333915.3312843228,
+  "edges_per_sec": 6.344203786781352,
+  "ts": "20260805_101031"
+}

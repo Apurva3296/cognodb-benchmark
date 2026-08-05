@@ -1,0 +1,8 @@
+{
+  "platform": "falkordb_cloud",
+  "display_name": "FalkorDB Cloud",
+  "status": "failed",
+  "phase": "unknown",
+  "error": "AuthenticationError: invalid username-password pair or user is disabled.",
+  "ts": "20260804_152026"
+}

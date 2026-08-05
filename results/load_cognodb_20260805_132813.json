@@ -1,0 +1,24 @@
+{
+  "platform": "cognodb",
+  "batches": {
+    "nodes": 139,
+    "edges": 14111
+  },
+  "total_rows": {
+    "nodes": 27769,
+    "edges": 352768
+  },
+  "batch_size": 200,
+  "edge_batch_size": 25,
+  "ddl": {
+    "constraint_ok": true,
+    "index_ok": true,
+    "note": "neo4j-style IF NOT EXISTS DDL"
+  },
+  "nodes_skipped_resume": true,
+  "nodes_seconds": 0.32797040000150446,
+  "edges_seconds": 74516.03291880002,
+  "nodes_per_sec": 84669.2262468583,
+  "edges_per_sec": 4.734122123549044,
+  "ts": "20260805_132813"
+}

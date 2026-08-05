@@ -1,0 +1,21 @@
+{
+  "platform": "neo4j_local",
+  "batches": {
+    "nodes": 28,
+    "edges": 353
+  },
+  "total_rows": {
+    "nodes": 27769,
+    "edges": 352768
+  },
+  "ddl": {
+    "constraint_ok": true,
+    "index_ok": true,
+    "note": "neo4j-style IF NOT EXISTS DDL"
+  },
+  "nodes_seconds": 50.44962950000081,
+  "edges_seconds": 114.8466427000003,
+  "nodes_per_sec": 550.4302068263862,
+  "edges_per_sec": 3071.6439915574397,
+  "ts": "20260803_233044"
+}

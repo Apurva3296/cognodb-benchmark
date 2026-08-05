@@ -1,0 +1,8 @@
+{
+  "platform": "memgraph_cloud",
+  "display_name": "Memgraph Cloud",
+  "status": "failed",
+  "phase": "nodes",
+  "error": "ServiceUnavailable: Couldn't connect to 3.92.163.186:7687 (resolved to ('3.92.163.186:7687',)):\n[SSLCertVerificationError] Connection Failed. Please ensure that your database is listening on the correct host and port and that you have enabled encryption if required. Note that the default encryption setting has changed in Neo4j 4.0. See the docs for more information. Failed to establish encrypted connection. (code 1: Operation not permitted)",
+  "ts": "20260804_153706"
+}

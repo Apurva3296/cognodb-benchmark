@@ -1,0 +1,24 @@
+{
+  "platform": "neo4j_local",
+  "duration_s": 15,
+  "levels": {
+    "1": {
+      "completed_ops": 1230,
+      "elapsed_s": 15.036,
+      "ops_per_s": 81.81,
+      "read_ratio": 0.9
+    },
+    "10": {
+      "completed_ops": 1337,
+      "elapsed_s": 15.114,
+      "ops_per_s": 88.46,
+      "read_ratio": 0.9
+    },
+    "40": {
+      "completed_ops": 1513,
+      "elapsed_s": 15.308,
+      "ops_per_s": 98.83,
+      "read_ratio": 0.9
+    }
+  }
+}

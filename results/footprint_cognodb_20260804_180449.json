@@ -1,0 +1,16 @@
+{
+  "platform": "cognodb",
+  "display_name": "CognoDB",
+  "nodes": 27769,
+  "edges": 34972,
+  "labels": [
+    "Paper"
+  ],
+  "indexes": [
+    [
+      "paper_year",
+      "RANGE",
+      null
+    ]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "platform": "falkordb_cloud",
+  "display_name": "FalkorDB Cloud",
+  "status": "failed",
+  "phase": "unknown",
+  "error": "TypeError: FalkorDB.__init__() got an unexpected keyword argument 'retry_on_timeout'",
+  "ts": "20260804_195334"
+}

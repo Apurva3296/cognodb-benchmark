@@ -1,0 +1,30 @@
+{
+  "platform": "falkordb_cloud",
+  "duration_s": 30,
+  "levels": {
+    "1": {
+      "completed_ops": 300,
+      "elapsed_s": 30.085,
+      "ops_per_s": 9.97,
+      "read_ratio": 0.9
+    },
+    "10": {
+      "completed_ops": 2577,
+      "elapsed_s": 30.107,
+      "ops_per_s": 85.59,
+      "read_ratio": 0.9
+    },
+    "40": {
+      "completed_ops": 3033,
+      "elapsed_s": 30.413,
+      "ops_per_s": 99.73,
+      "read_ratio": 0.9
+    }
+  },
+  "dataset_state": {
+    "total_edges": 352768,
+    "nodes": 27769,
+    "edges": 352768,
+    "partial_load": false
+  }
+}

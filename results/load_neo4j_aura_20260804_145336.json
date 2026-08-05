@@ -1,0 +1,8 @@
+{
+  "platform": "neo4j_aura",
+  "display_name": "Neo4j AuraDB Free",
+  "status": "failed",
+  "phase": "nodes",
+  "error": "ServiceUnavailable: Unable to retrieve routing information",
+  "ts": "20260804_145336"
+}

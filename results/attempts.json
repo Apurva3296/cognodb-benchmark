@@ -1,0 +1,25 @@
+{
+  "purpose": "Permanent record of the 256MB self-hosted attempt, preserved as evidence. This row is NEVER collapsed into the 512MB empirical-floor row in reports.",
+  "rows": [
+    {
+      "platform": "neo4j_local_attempt_256m",
+      "display_name": "Neo4j Community (self-hosted, 256MB attempt)",
+      "cpu": "0.5 vCPU",
+      "ram": "256MB (advertised-parity target)",
+      "status": "oom-killed on re-load; first load completed but not a stable substrate",
+      "container_settings": "--cpus=0.5 --memory=256m, heap initial 64m / max 128m, pagecache 64m",
+      "total_rows": {"nodes": 27769, "edges": 352768},
+      "nodes_seconds": 84.0,
+      "edges_seconds": 272.6,
+      "nodes_per_sec": 331,
+      "edges_per_sec": 1294,
+      "ddl": {
+        "constraint_ok": true,
+        "index_ok": true,
+        "note": "neo4j-style IF NOT EXISTS DDL (from the completed first load)"
+      },
+      "failure_evidence": "docker inspect: OOMKilled=true, RestartCount=0 (kernel OOM under cgroup limit during bulk MERGE ingest)",
+      "notes": "First ingest completed but at 2-3x lower throughput than the 512MB floor (331 vs 550 n/s, 1294 vs 3072 rel/s). Re-load OOM-killed (OOMKilled=true). Does NOT represent a completed benchmark run - preserved as evidence of the advertised-cap failure mode."
+    }
+  ]
+}

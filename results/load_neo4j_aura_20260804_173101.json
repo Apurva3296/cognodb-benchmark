@@ -1,0 +1,23 @@
+{
+  "platform": "neo4j_aura",
+  "batches": {
+    "nodes": 28,
+    "edges": 353
+  },
+  "total_rows": {
+    "nodes": 27769,
+    "edges": 352768
+  },
+  "batch_size": 1000,
+  "edge_batch_size": 1000,
+  "ddl": {
+    "constraint_ok": true,
+    "index_ok": true,
+    "note": "neo4j-style IF NOT EXISTS DDL"
+  },
+  "nodes_seconds": 6.074046300011105,
+  "edges_seconds": 53.64082440000493,
+  "nodes_per_sec": 4571.746514337441,
+  "edges_per_sec": 6576.483563514501,
+  "ts": "20260804_173101"
+}

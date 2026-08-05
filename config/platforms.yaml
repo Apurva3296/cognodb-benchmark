@@ -1,0 +1,62 @@
+platforms:
+  cognodb:
+    display_name: "CognoDB"
+    driver: "cognodb"
+    uri_env: "COGNODB_URI"
+    user_env: "COGNODB_USER"
+    password_env: "COGNODB_PASSWORD"
+    hosted: true
+    storage: "TBD - record from signup console"
+    region: "TBD - match CognoDB region on all platforms"
+    cpu: "0.5 vCPU (advertised)"
+    ram: "256MB (advertised - VERIFY against actual container)"
+    batch_size: 200
+    edge_batch_size: 25
+  neo4j_aura:
+    display_name: "Neo4j AuraDB Free"
+    driver: "neo4j"
+    uri_env: "AURA_URI"
+    user_env: "AURA_USER"
+    password_env: "AURA_PASSWORD"
+    hosted: true
+    storage: "disk (native store)"
+    region: "TBD"
+    cpu: "TBD - record from console"
+    ram: "TBD - record from console"
+  memgraph_cloud:
+    display_name: "Memgraph Cloud"
+    driver: "neo4j"
+    uri_env: "MEMGRAPH_URI"
+    user_env: "MEMGRAPH_USER"
+    password_env: "MEMGRAPH_PASSWORD"
+    batch_size: 100
+    edge_batch_size: 100
+    hosted: true
+    storage: "in-memory"
+    region: "TBD"
+    cpu: "TBD - record from console"
+    ram: "TBD - record from console"
+  falkordb_cloud:
+    display_name: "FalkorDB Cloud"
+    driver: "falkordb"
+    uri_env: "FALKORDB_URI"
+    user_env: "FALKORDB_USER"
+    password_env: "FALKORDB_PASSWORD"
+    batch_size: 500
+    edge_batch_size: 500
+    hosted: true
+    storage: "redis-backed"
+    region: "TBD"
+    cpu: "TBD - record from console"
+    ram: "TBD - record from console"
+  neo4j_local:
+    display_name: "Neo4j Community (Docker, capped)"
+    driver: "neo4j"
+    uri_env: "NEO4J_LOCAL_URI"
+    user_env: "NEO4J_LOCAL_USER"
+    password_env: "NEO4J_LOCAL_PASSWORD"
+    hosted: false
+    storage: "disk (native store), docker --cpus=0.5 --memory=512m"
+    region: "local"
+    cpu: "0.5 vCPU (docker --cpus=0.5)"
+    ram: "512MB (empirical floor; 256MB attempt OOM-killed - see results/attempts.json)"
